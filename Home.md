@@ -1,2 +1,3 @@
 Welcome to the TextWiki1 wiki!
-bla bla 
+
+Hier sollte rein, wie man so vernünftig wie möglich Unterricht erteilt.
